@@ -1,0 +1,90 @@
+<app-header></app-header>
+
+<!-- 404 Section -->
+<section style="padding: 150px 0; background: var(--black); text-align: center;">
+  <div class="container">
+    <div style="max-width: 600px; margin: 0 auto;">
+      <div style="font-size: 120px; font-weight: 800; color: var(--gold); line-height: 1; margin-bottom: 20px;">
+        404
+      </div>
+      <h1 style="font-size: 36px; color: var(--white); margin-bottom: 20px; font-weight: 600;">
+        Səhifə Tapılmadı
+      </h1>
+      <p style="font-size: 18px; color: var(--gray-light); margin-bottom: 40px; line-height: 1.6;">
+        Axtardığınız səhifə mövcud deyil və ya silinib. Zəhmət olmasa ana səhifəyə qayıdın və ya aşağıdakı linklərdən istifadə edin.
+      </p>
+      <div style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;">
+        <a routerLink="/" class="btn btn-primary btn-lg">
+          <i class="fas fa-home"></i>
+          <span>Ana Səhifə</span>
+        </a>
+        <a routerLink="/products/cameras" class="btn btn-outline btn-lg">
+          <i class="fas fa-video"></i>
+          <span>Məhsullar</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Popular Links -->
+<section style="padding: 80px 0; background: var(--black-light);">
+  <div class="container">
+    <h2 style="text-align: center; font-size: 32px; color: var(--white); margin-bottom: 40px;">
+      Populyar Səhifələr
+    </h2>
+    <div class="products-grid" style="grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px;">
+      <a routerLink="/products/cameras" class="product-card" style="text-decoration: none; display: block;">
+        <div class="product-image" style="height: 200px;">
+          <div class="product-placeholder">
+            <i class="fas fa-video" style="font-size: 48px;"></i>
+          </div>
+        </div>
+        <div class="product-content">
+          <h3 class="product-name">Kameralar</h3>
+          <p class="product-desc">Təhlükəsizlik kameraları və sistemləri</p>
+        </div>
+      </a>
+
+      <a routerLink="/products/damafonlar" class="product-card" style="text-decoration: none; display: block;">
+        <div class="product-image" style="height: 200px;">
+          <div class="product-placeholder">
+            <i class="fas fa-bell" style="font-size: 48px;"></i>
+          </div>
+        </div>
+        <div class="product-content">
+          <h3 class="product-name">Damafonlar</h3>
+          <p class="product-desc">Video damafon sistemləri</p>
+        </div>
+      </a>
+
+      <a routerLink="/products/projectors" class="product-card" style="text-decoration: none; display: block;">
+        <div class="product-image" style="height: 200px;">
+          <div class="product-placeholder">
+            <i class="fas fa-film" style="font-size: 48px;"></i>
+          </div>
+        </div>
+        <div class="product-content">
+          <h3 class="product-name">Proyektorlar</h3>
+          <p class="product-desc">Ev kinoteatrı proyektorları</p>
+        </div>
+      </a>
+
+      <a routerLink="/products/tv-boxes" class="product-card" style="text-decoration: none; display: block;">
+        <div class="product-image" style="height: 200px;">
+          <div class="product-placeholder">
+            <i class="fas fa-tv" style="font-size: 48px;"></i>
+          </div>
+        </div>
+        <div class="product-content">
+          <h3 class="product-name">TV Boxlar</h3>
+          <p class="product-desc">Android TV Boxlar</p>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<app-footer></app-footer>
+<app-back-to-top></app-back-to-top>
+

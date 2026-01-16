@@ -1,0 +1,56 @@
+<app-header></app-header>
+
+<app-breadcrumb [items]="breadcrumbItems"></app-breadcrumb>
+
+<!-- Page Header -->
+<section style="padding: 60px 0; background: var(--black);">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">TV Boxlar</span>
+      <h1 class="section-title">IPTV <span class="gold">Xidməti</span></h1>
+      <p class="section-description">Peşəkar IPTV xidmətləri. Yüzlərlə TV kanalı, idman kanalları və HD keyfiyyət. 1 illik abunə paketləri.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Products Grid -->
+<section class="product-category" style="padding: 60px 0;">
+  <div class="container">
+    <div class="products-grid">
+      <div class="product-card">
+        <div class="product-image">
+          <div class="product-placeholder"><i class="fas fa-rocket"></i></div>
+          <div class="product-badge pro">Pro</div>
+          <div class="product-overlay">
+            <a routerLink="/" fragment="contact" class="btn btn-sm">Qiymət Al</a>
+            <a href="https://tap.az/viplar/..." target="_blank" rel="noopener noreferrer" class="btn btn-sm" style="margin-top: 10px; background: transparent; border: 1px solid var(--white);"><i class="fas fa-external-link-alt"></i> tap.az-da Bax</a>
+          </div>
+        </div>
+        <div class="product-content">
+          <h4 class="product-name">IPTV Abunə Paketi</h4>
+          <p class="product-desc">1 illik IPTV abunə paketi. Yüzlərlə TV kanalı, idman kanalları və HD keyfiyyət.</p>
+          <div class="product-features">
+            <span><i class="fas fa-check"></i> 1 İllik Abunə</span>
+            <span><i class="fas fa-check"></i> TV Kanalları</span>
+            <span><i class="fas fa-check"></i> İdman Kanalları</span>
+            <span><i class="fas fa-check"></i> HD Keyfiyyət</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Back to Categories -->
+<section style="padding: 40px 0; background: var(--black-light);">
+  <div class="container" style="text-align: center;">
+    <a routerLink="/products/tv-boxes" class="btn btn-outline">
+      <i class="fas fa-arrow-left"></i>
+      <span>Bütün TV Boxlara Qayıt</span>
+    </a>
+  </div>
+</section>
+
+<app-footer></app-footer>
+<app-back-to-top></app-back-to-top>
+

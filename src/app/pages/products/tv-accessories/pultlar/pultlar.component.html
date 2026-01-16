@@ -1,0 +1,101 @@
+<app-header></app-header>
+
+<app-breadcrumb [items]="breadcrumbItems"></app-breadcrumb>
+
+<!-- Page Header -->
+<section style="padding: 60px 0; background: var(--black);">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">TV Aksesuarları</span>
+      <h1 class="section-title">Pultlar & <span class="gold">Aksesuarlar</span></h1>
+      <p class="section-description">Universal pultlar, simsiz klaviaturalar və digər aksesuarlar. Bluetooth dəstəyi və çox dilli dəstək.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Products Grid -->
+<section class="product-category" style="padding: 60px 0;">
+  <div class="container">
+    <div class="products-grid">
+      <!-- TV Pultları -->
+      <div class="product-card">
+        <div class="product-image">
+          <div class="product-placeholder"><i class="fas fa-tv"></i></div>
+          <div class="product-badge">Populyar</div>
+          <div class="product-overlay">
+            <a routerLink="/" fragment="contact" class="btn btn-sm">Qiymət Al</a>
+            <a href="https://tap.az/viplar/..." target="_blank" rel="noopener noreferrer" class="btn btn-sm" style="margin-top: 10px; background: transparent; border: 1px solid var(--white);"><i class="fas fa-external-link-alt"></i> tap.az-da Bax</a>
+          </div>
+        </div>
+        <div class="product-content">
+          <h4 class="product-name">TV Pultları</h4>
+          <p class="product-desc">Televizorlar üçün pultlar. Bütün TV markaları üçün uyğun və infraqırmızı dəstəyi ilə.</p>
+          <div class="product-features">
+            <span><i class="fas fa-check"></i> İnfraqırmızı</span>
+            <span><i class="fas fa-check"></i> Universal</span>
+            <span><i class="fas fa-check"></i> Bütün Markalar</span>
+            <span><i class="fas fa-check"></i> Uzunömürlü</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Krosna Pultları -->
+      <div class="product-card">
+        <div class="product-image">
+          <div class="product-placeholder"><i class="fas fa-satellite-dish"></i></div>
+          <div class="product-badge new">Yeni</div>
+          <div class="product-overlay">
+            <a routerLink="/" fragment="contact" class="btn btn-sm">Qiymət Al</a>
+            <a href="https://tap.az/viplar/..." target="_blank" rel="noopener noreferrer" class="btn btn-sm" style="margin-top: 10px; background: transparent; border: 1px solid var(--white);"><i class="fas fa-external-link-alt"></i> tap.az-da Bax</a>
+          </div>
+        </div>
+        <div class="product-content">
+          <h4 class="product-name">Krosna Pultları</h4>
+          <p class="product-desc">Krosna aparatları üçün pultlar. Peyk receiver cihazlarını idarə etmək üçün.</p>
+          <div class="product-features">
+            <span><i class="fas fa-check"></i> İnfraqırmızı</span>
+            <span><i class="fas fa-check"></i> Universal</span>
+            <span><i class="fas fa-check"></i> Uzunömürlü</span>
+            <span><i class="fas fa-check"></i> Asan İstifadə</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Simsiz Klaviaturalar -->
+      <div class="product-card">
+        <div class="product-image">
+          <div class="product-placeholder"><i class="fas fa-keyboard"></i></div>
+          <div class="product-badge">Populyar</div>
+          <div class="product-overlay">
+            <a routerLink="/" fragment="contact" class="btn btn-sm">Qiymət Al</a>
+            <a href="https://tap.az/viplar/..." target="_blank" rel="noopener noreferrer" class="btn btn-sm" style="margin-top: 10px; background: transparent; border: 1px solid var(--white);"><i class="fas fa-external-link-alt"></i> tap.az-da Bax</a>
+          </div>
+        </div>
+        <div class="product-content">
+          <h4 class="product-name">Simsiz Klaviaturalar</h4>
+          <p class="product-desc">TV Boxlar və smart TV-lər üçün simsiz klaviaturalar. Bluetooth dəstəyi ilə.</p>
+          <div class="product-features">
+            <span><i class="fas fa-check"></i> Bluetooth</span>
+            <span><i class="fas fa-check"></i> Simsiz</span>
+            <span><i class="fas fa-check"></i> Uzunömürlü</span>
+            <span><i class="fas fa-check"></i> Ergonomik</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Back to Categories -->
+<section style="padding: 40px 0; background: var(--black-light);">
+  <div class="container" style="text-align: center;">
+    <a routerLink="/products/tv-accessories" class="btn btn-outline">
+      <i class="fas fa-arrow-left"></i>
+      <span>Bütün TV Aksesuarlarına Qayıt</span>
+    </a>
+  </div>
+</section>
+
+<app-footer></app-footer>
+<app-back-to-top></app-back-to-top>
+

@@ -1,0 +1,19 @@
+<section class="breadcrumb-section" style="padding: 120px 0 40px; background: var(--black-light);">
+  <div class="container">
+    <div class="breadcrumb" style="display: flex; align-items: center; gap: 12px; font-size: 14px; color: var(--gray);">
+      <ng-container *ngFor="let item of items; let last = last">
+        <ng-container *ngIf="!last">
+          <a *ngIf="item.route; else noRoute" [routerLink]="item.route" style="color: var(--gray-light); text-decoration: none;">
+            {{ item.label }}
+          </a>
+          <ng-template #noRoute>
+            <span style="color: var(--gray-light);">{{ item.label }}</span>
+          </ng-template>
+          <i class="fas fa-chevron-right" style="font-size: 10px;"></i>
+        </ng-container>
+        <span *ngIf="last" style="color: var(--gold);">{{ item.label }}</span>
+      </ng-container>
+    </div>
+  </div>
+</section>
+

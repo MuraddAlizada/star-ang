@@ -1,0 +1,431 @@
+<app-header></app-header>
+
+<main role="main" id="main-content">
+  <!-- Hero Section -->
+  <section class="hero" id="home" aria-label="Ana Səhifə">
+    <div class="hero-bg">
+      <div class="hero-gradient"></div>
+      <div class="hero-pattern"></div>
+    </div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <i class="fas fa-shield-halved"></i>
+          <span>Premium Təhlükəsizlik Həlləri</span>
+        </div>
+        <h1 class="hero-title">
+          <span class="hero-title-line">Ağıllı Elektronika</span>
+          <span class="hero-title-line gold">Etibarlı Təhlükəsizlik</span>
+        </h1>
+        <p class="hero-description">
+          Eviniz və işiniz üçün ən müasir təhlükəsizlik kameraları, damafonlar, proyektorlar və TV aksesuarları. 
+          Keyfiyyət və peşəkarlıqla xidmətinizdəyik.
+        </p>
+        <div class="hero-buttons">
+          <a routerLink="/products/cameras" class="btn btn-primary btn-lg">
+            <i class="fas fa-shopping-bag"></i>
+            <span>Məhsullara Bax</span>
+          </a>
+          <a routerLink="/" fragment="contact" class="btn btn-outline btn-lg">
+            <i class="fas fa-phone"></i>
+            <span>Bizimlə Əlaqə</span>
+          </a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-card hero-card-1">
+          <i class="fas fa-video"></i>
+          <span>WiFi Kamera</span>
+        </div>
+        <div class="hero-card hero-card-2">
+          <i class="fas fa-door-open"></i>
+          <span>Damafon</span>
+        </div>
+        <div class="hero-card hero-card-3">
+          <i class="fas fa-box"></i>
+          <span>TV Box</span>
+        </div>
+        <div class="hero-card hero-card-4">
+          <i class="fas fa-video"></i>
+          <span>Proyektor</span>
+        </div>
+        <div class="hero-circle"></div>
+        <div class="hero-ring"></div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Aşağı Sürüşdür</span>
+      <i class="fas fa-chevron-down"></i>
+    </div>
+  </section>
+
+  <!-- Trust Badges -->
+  <section class="trust-badges">
+    <div class="container">
+      <div class="badges-grid">
+        <div class="badge-item">
+          <i class="fas fa-shield-halved"></i>
+          <span>Orijinal Məhsul</span>
+        </div>
+        <div class="badge-item">
+          <i class="fas fa-truck-fast"></i>
+          <span>Sürətli Çatdırılma</span>
+        </div>
+        <div class="badge-item">
+          <i class="fas fa-certificate"></i>
+          <span>Zəmanət</span>
+        </div>
+        <div class="badge-item">
+          <i class="fas fa-headset"></i>
+          <span>Dəstək</span>
+        </div>
+        <div class="badge-item">
+          <i class="fas fa-store"></i>
+          <span>Mağaza</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products Section -->
+  <section class="products" id="products">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Məhsullarımız</span>
+        <h2 class="section-title">Premium Elektronika <span class="gold">Həlləri</span></h2>
+        <p class="section-description">
+          Eviniznin və işinizin təhlükəsizliyi üçün ən yaxşı keyfiyyətli məhsullar
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Security Cameras -->
+  <section class="product-category" id="cameras">
+    <div class="container">
+      <div class="category-header">
+        <div class="category-icon">
+          <i class="fas fa-camera"></i>
+        </div>
+        <div class="category-info">
+          <h3 class="category-title">Təhlükəsizlik Kameraları</h3>
+          <p class="category-description">WiFi kameralar, 360° kameralar və DVR sistemləri</p>
+        </div>
+      </div>
+      
+      <div class="products-grid">
+        <app-product-card *ngFor="let product of cameras" [product]="product"></app-product-card>
+      </div>
+    </div>
+  </section>
+
+  <!-- Damafonlar -->
+  <section class="product-category alt-bg" id="damafonlar">
+    <div class="container">
+      <div class="category-header">
+        <div class="category-icon">
+          <i class="fas fa-door-open"></i>
+        </div>
+        <div class="category-info">
+          <h3 class="category-title">Damafonlar</h3>
+          <p class="category-description">Video damafonlar və qapı zəngi sistemləri</p>
+        </div>
+      </div>
+      
+      <div class="products-grid">
+        <app-product-card *ngFor="let product of damafonlar" [product]="product"></app-product-card>
+      </div>
+    </div>
+  </section>
+
+  <!-- Proyektorlar -->
+  <section class="product-category" id="projectors">
+    <div class="container">
+      <div class="category-header">
+        <div class="category-icon">
+          <i class="fas fa-video"></i>
+        </div>
+        <div class="category-info">
+          <h3 class="category-title">Proyektorlar</h3>
+          <p class="category-description">Ev kinoteatrı və ofis üçün proyektorlar</p>
+        </div>
+      </div>
+      
+      <div class="products-grid">
+        <app-product-card *ngFor="let product of projectors" [product]="product"></app-product-card>
+      </div>
+    </div>
+  </section>
+
+  <!-- TV Boxlar -->
+  <section class="product-category alt-bg" id="tv-boxes">
+    <div class="container">
+      <div class="category-header">
+        <div class="category-icon">
+          <i class="fas fa-box"></i>
+        </div>
+        <div class="category-info">
+          <h3 class="category-title">TV Boxlar</h3>
+          <p class="category-description">Android Smart TV boxlar</p>
+        </div>
+      </div>
+      
+      <div class="products-grid">
+        <app-product-card *ngFor="let product of tvBoxes" [product]="product"></app-product-card>
+      </div>
+    </div>
+  </section>
+
+  <!-- TV Aksesuarları -->
+  <section class="product-category" id="tv-accessories">
+    <div class="container">
+      <div class="category-header">
+        <div class="category-icon">
+          <i class="fas fa-tv"></i>
+        </div>
+        <div class="category-info">
+          <h3 class="category-title">TV Aksesuarları</h3>
+          <p class="category-description">Kronşteynlər, kabellər və digər aksesuarlar</p>
+        </div>
+      </div>
+      
+      <div class="products-grid products-grid-4">
+        <app-product-card *ngFor="let product of tvAccessories" [product]="product"></app-product-card>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section class="why-us" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Niyə Biz?</span>
+        <h2 class="section-title">Star Electronics <span class="gold">Üstünlükləri</span></h2>
+        <p class="section-description">
+          Müştərilərimizin etibarını qazanmağımızın səbəbləri
+        </p>
+      </div>
+      
+      <div class="why-us-grid">
+        <div class="why-card">
+          <div class="why-icon">
+            <i class="fas fa-gem"></i>
+          </div>
+          <h4 class="why-title">Yüksək Keyfiyyət</h4>
+          <p class="why-desc">Yalnız orijinal və yüksək keyfiyyətli məhsullar satırıq. Hər məhsul diqqətlə seçilir.</p>
+        </div>
+        
+        <div class="why-card">
+          <div class="why-icon">
+            <i class="fas fa-user-tie"></i>
+          </div>
+          <h4 class="why-title">Peşəkar Xidmət</h4>
+          <p class="why-desc">Təcrübəli komandamız sizə ən yaxşı həlli tapmaqda kömək edəcək. Quraşdırma xidməti.</p>
+        </div>
+        
+        <div class="why-card">
+          <div class="why-icon">
+            <i class="fas fa-store-alt"></i>
+          </div>
+          <h4 class="why-title">Mağaza + Onlayn</h4>
+          <p class="why-desc">Həm mağazamızda, həm də onlayn platformamızda xidmətinizdəyik.</p>
+        </div>
+        
+        <div class="why-card">
+          <div class="why-icon">
+            <i class="fas fa-shield-heart"></i>
+          </div>
+          <h4 class="why-title">Zəmanət & Dəstək</h4>
+          <p class="why-desc">Bütün məhsullara zəmanət veririk. Satış sonrası texniki dəstək təmin edirik.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Store Information -->
+  <section class="store-info" id="contact">
+    <div class="container">
+      <div class="store-grid">
+        <div class="store-content">
+          <span class="section-tag">Əlaqə</span>
+          <h2 class="section-title">Bizimlə <span class="gold">Əlaqə</span></h2>
+          <p class="store-text">
+            Mağazamızda məhsullarımızı yaxından görə və sınaya bilərsiniz. 
+            Peşəkar məsləhət üçün bizimlə əlaqə saxlayın.
+          </p>
+          
+          <div class="contact-cards">
+            <div class="contact-card">
+              <div class="contact-icon">
+                <i class="fas fa-location-dot"></i>
+              </div>
+              <div class="contact-details">
+                <h5>Ünvan</h5>
+                <p>Abseron Mall<br>Bakı, Azərbaycan</p>
+              </div>
+            </div>
+            
+            <div class="contact-card">
+              <div class="contact-icon">
+                <i class="fas fa-clock"></i>
+              </div>
+              <div class="contact-details">
+                <h5>İş Saatları</h5>
+                <p>Bazar ertəsi - Şənbə<br>09:00 - 17:00</p>
+              </div>
+            </div>
+            
+            <div class="contact-card">
+              <div class="contact-icon">
+                <i class="fas fa-phone"></i>
+              </div>
+              <div class="contact-details">
+                <h5>Telefon</h5>
+                <p>+994 55 210 55 26</p>
+              </div>
+            </div>
+            
+            <div class="contact-card">
+              <div class="contact-icon">
+                <i class="fas fa-envelope"></i>
+              </div>
+              <div class="contact-details">
+                <h5>Email</h5>
+                <p>sales@starelectronics.az<br>starelektronics7@gmail.com</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="social-links">
+            <a href="https://wa.me/9945521055526" class="social-link whatsapp" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer">
+              <i class="fab fa-whatsapp"></i>
+            </a>
+            <a href="https://www.instagram.com/star_elektronics/" class="social-link instagram" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+              <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://www.tiktok.com/@starelektronics" class="social-link tiktok" aria-label="TikTok" target="_blank" rel="noopener noreferrer">
+              <i class="fab fa-tiktok"></i>
+            </a>
+            <a href="https://tap.az/shops/star_electronika" class="social-link tapaz" aria-label="tap.az" target="_blank" rel="noopener noreferrer">
+              <i class="fas fa-store"></i>
+            </a>
+          </div>
+          
+          <div class="map-container">
+            <h4 class="map-title"><i class="fas fa-map-marker-alt"></i> Xəritədə Yerləşmə</h4>
+            <div class="map-wrapper">
+              <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3009.7838369143074!2d49.7719037!3d40.33201249999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f8!3m3!1m2!1s0x40307feda57a3c7d%3A0xb787b99daa4cc3a0!2sStar%20Electronics!5e1!3m2!1str!2saz!4v1768034559945!5m2!1str!2saz" 
+                width="100%" 
+                height="250" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Star Electronics - Abseron Mall, Bakı ünvanının Google Maps xəritəsi"
+                aria-label="Star Electronics mağazasının yerləşdiyi yer - Abseron Mall, Bakı">
+              </iframe>
+            </div>
+          </div>
+        </div>
+        
+        <div class="contact-form-wrapper">
+          <div class="contact-form-card">
+            <h3 class="form-title">Qiymət Təklifi Alın</h3>
+            <p class="form-subtitle">Formu doldurun, tezliklə sizinlə əlaqə saxlayaq</p>
+            
+            <div *ngIf="submitMessage" class="notification" [class.notification-success]="submitMessageType === 'success'" [class.notification-error]="submitMessageType === 'error'">
+              {{ submitMessage }}
+            </div>
+            
+            <form [formGroup]="contactForm" (ngSubmit)="onSubmit()" class="contact-form">
+              <div class="form-group">
+                <input 
+                  type="text" 
+                  id="name" 
+                  formControlName="name"
+                  placeholder=" "
+                  [class.error]="contactForm.get('name')?.invalid && contactForm.get('name')?.touched">
+                <label for="name">Adınız *</label>
+                <span class="form-error" *ngIf="contactForm.get('name')?.invalid && contactForm.get('name')?.touched">
+                  {{ getFieldError('name') }}
+                </span>
+              </div>
+              
+              <div class="form-group">
+                <input 
+                  type="tel" 
+                  id="phone" 
+                  formControlName="phone"
+                  placeholder=" "
+                  [class.error]="contactForm.get('phone')?.invalid && contactForm.get('phone')?.touched">
+                <label for="phone">Telefon *</label>
+                <span class="form-error" *ngIf="contactForm.get('phone')?.invalid && contactForm.get('phone')?.touched">
+                  {{ getFieldError('phone') }}
+                </span>
+              </div>
+              
+              <div class="form-group">
+                <input 
+                  type="email" 
+                  id="email" 
+                  formControlName="email"
+                  placeholder=" "
+                  [class.error]="contactForm.get('email')?.invalid && contactForm.get('email')?.touched">
+                <label for="email">Email (İstəyə bağlı)</label>
+                <span class="form-error" *ngIf="contactForm.get('email')?.invalid && contactForm.get('email')?.touched">
+                  {{ getFieldError('email') }}
+                </span>
+              </div>
+              
+              <div class="form-group">
+                <select 
+                  id="product-type" 
+                  formControlName="productType"
+                  [class.error]="contactForm.get('productType')?.invalid && contactForm.get('productType')?.touched">
+                  <option value="" disabled>Məhsul Növü Seçin *</option>
+                  <option value="cameras">Təhlükəsizlik Kameraları</option>
+                  <option value="damafonlar">Damafonlar</option>
+                  <option value="projectors">Proyektorlar</option>
+                  <option value="tv-box">TV Boxlar</option>
+                  <option value="tv-accessories">TV Aksesuarları</option>
+                  <option value="krosna">Krosna Aparatları</option>
+                  <option value="other">Digər</option>
+                </select>
+                <span class="form-error" *ngIf="contactForm.get('productType')?.invalid && contactForm.get('productType')?.touched">
+                  {{ getFieldError('productType') }}
+                </span>
+              </div>
+              
+              <div class="form-group">
+                <textarea 
+                  id="message" 
+                  formControlName="message"
+                  rows="4" 
+                  placeholder=" " 
+                  maxlength="500"></textarea>
+                <label for="message">Mesajınız (İstəyə bağlı)</label>
+                <span class="form-char-count">{{ messageCharCount }}/500</span>
+              </div>
+              
+              <button 
+                type="submit" 
+                class="btn btn-primary btn-block"
+                [disabled]="isSubmitting">
+                <span *ngIf="!isSubmitting">Göndər</span>
+                <span *ngIf="isSubmitting">
+                  <i class="fas fa-spinner fa-spin"></i> Göndərilir...
+                </span>
+                <i *ngIf="!isSubmitting" class="fas fa-paper-plane"></i>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<app-footer></app-footer>
+<app-back-to-top></app-back-to-top>
+

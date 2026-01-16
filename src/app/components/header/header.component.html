@@ -1,0 +1,45 @@
+<header class="header" [class.scrolled]="isScrolled" id="header" role="banner">
+  <div class="container">
+    <nav class="nav" role="navigation" aria-label="Əsas Naviqasiya">
+      <a routerLink="/" class="logo" aria-label="Star Electronics - Ana Səhifə">
+        <img src="assets/images/logo.jpeg" alt="Star Electronics Logo" width="70" height="70" loading="eager">
+      </a>
+      
+      <ul class="nav-menu" [class.active]="isMobileMenuOpen" id="nav-menu">
+        <button class="mobile-menu-close" (click)="closeMobileMenu()" aria-label="Menunu bağla">
+          <i class="fas fa-times"></i>
+        </button>
+        <li><a routerLink="/" class="nav-link" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}" (click)="closeMobileMenu()">Ana Səhifə</a></li>
+        <li class="nav-dropdown">
+          <a href="#" class="nav-link dropdown-toggle">
+            <span>Məhsullar</span>
+            <i class="fas fa-chevron-down"></i>
+          </a>
+          <ul class="dropdown-menu">
+            <li><a routerLink="/products/cameras" (click)="closeMobileMenu()"><i class="fas fa-video"></i> Kameralar</a></li>
+            <li><a routerLink="/products/damafonlar" (click)="closeMobileMenu()"><i class="fas fa-bell"></i> Damafonlar</a></li>
+            <li><a routerLink="/products/projectors" (click)="closeMobileMenu()"><i class="fas fa-video"></i> Proyektorlar</a></li>
+            <li><a routerLink="/products/tv-boxes" (click)="closeMobileMenu()"><i class="fas fa-box"></i> TV Boxlar</a></li>
+            <li><a routerLink="/products/tv-accessories" (click)="closeMobileMenu()"><i class="fas fa-tv"></i> TV Aksesuarları</a></li>
+          </ul>
+        </li>
+        <li><a routerLink="/" fragment="about" class="nav-link" (click)="closeMobileMenu()">Haqqımızda</a></li>
+        <li><a routerLink="/" fragment="contact" class="nav-link" (click)="closeMobileMenu()">Əlaqə</a></li>
+      </ul>
+      
+      <div class="nav-actions">
+        <app-search></app-search>
+        <a routerLink="/" fragment="contact" class="btn btn-primary">
+          <span>Qiymət Al</span>
+          <i class="fas fa-arrow-right"></i>
+        </a>
+        <button class="mobile-toggle" (click)="toggleMobileMenu()" [class.active]="isMobileMenuOpen" id="mobile-toggle" aria-label="Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+  </div>
+</header>
+

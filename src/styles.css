@@ -1,0 +1,18 @@
+/* ========================================
+   Global Styles - Star Electronics Angular
+   ======================================== */
+
+/* Import CSS from original project */
+/* Note: styles.css already imports variables, base, and components */
+@import './assets/css/styles.css';
+
+/* Angular specific overrides */
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}

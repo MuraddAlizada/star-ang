@@ -1,0 +1,70 @@
+<app-header></app-header>
+
+<!-- Breadcrumb -->
+<section style="padding: 120px 0 40px; background: var(--black-light);">
+  <div class="container">
+    <div style="display: flex; align-items: center; gap: 12px; font-size: 14px; color: var(--gray);">
+      <a routerLink="/" style="color: var(--gray-light);">Ana Səhifə</a>
+      <i class="fas fa-chevron-right" style="font-size: 10px;"></i>
+      <span style="color: var(--gold);">Proyektorlar</span>
+    </div>
+  </div>
+</section>
+
+<!-- Page Header -->
+<section style="padding: 60px 0; background: var(--black);">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Məhsullarımız</span>
+      <h1 class="section-title">Proyektor <span class="gold">Sistemləri</span></h1>
+      <p class="section-description">Ev kinoteatrı, ofis və mini proyektorlar. Yüksək keyfiyyətli görüntü və müasir funksiyalar.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Category Grid -->
+<section class="product-category" style="padding: 60px 0;">
+  <div class="container">
+    <div class="products-grid" style="grid-template-columns: repeat(2, 1fr); gap: 40px;">
+      <!-- Proyektorlar -->
+      <div class="product-card" style="cursor: pointer;" [routerLink]="['/products/projectors', 'ev']">
+        <div class="product-image" style="height: 250px;">
+          <div class="product-placeholder"><i class="fas fa-film" style="font-size: 48px;"></i></div>
+          <div class="product-badge">Populyar</div>
+        </div>
+        <div class="product-content">
+          <h3 class="product-name" style="font-size: 24px; margin-bottom: 16px;">Proyektorlar</h3>
+          <p class="product-desc" style="font-size: 16px; margin-bottom: 20px;">Evinizi kinoteatra çevirin. Yüksək keyfiyyətli görüntü ilə UHD və HDR dəstəyi.</p>
+          <div class="product-features" style="margin-bottom: 24px;">
+            <span><i class="fas fa-check"></i> UHD</span>
+            <span><i class="fas fa-check"></i> Android OS</span>
+            <span><i class="fas fa-check"></i> HDR Dəstəyi</span>
+            <span><i class="fas fa-check"></i> WiFi Bağlantı</span>
+          </div>
+          <a [routerLink]="['/products/projectors', 'ev']" class="btn btn-primary btn-block">Məhsullara Bax</a>
+        </div>
+      </div>
+
+      <!-- Mini Proyektorlar -->
+      <div class="product-card" style="cursor: pointer;" [routerLink]="['/products/projectors', 'mini']">
+        <div class="product-image" style="height: 250px;">
+          <div class="product-placeholder"><i class="fas fa-cube" style="font-size: 48px;"></i></div>
+          <div class="product-badge new">Yeni</div>
+        </div>
+        <div class="product-content">
+          <h3 class="product-name" style="font-size: 24px; margin-bottom: 16px;">Mini Proyektorlar</h3>
+          <p class="product-desc" style="font-size: 16px; margin-bottom: 20px;">Kompakt və portativ. Hər yerə aparın. Android OS ilə işləyir və Bluetooth dəstəyi.</p>
+          <div class="product-features" style="margin-bottom: 24px;">
+            <span><i class="fas fa-check"></i> Portativ</span>
+            <span><i class="fas fa-check"></i> Bluetooth</span>
+            <span><i class="fas fa-check"></i> Android OS</span>
+          </div>
+          <a [routerLink]="['/products/projectors', 'mini']" class="btn btn-primary btn-block">Məhsullara Bax</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<app-footer></app-footer>
+<app-back-to-top></app-back-to-top>

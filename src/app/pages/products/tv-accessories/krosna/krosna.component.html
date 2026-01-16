@@ -1,0 +1,79 @@
+<app-header></app-header>
+
+<app-breadcrumb [items]="breadcrumbItems"></app-breadcrumb>
+
+<!-- Page Header -->
+<section style="padding: 60px 0; background: var(--black);">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">TV Aksesuarları</span>
+      <h1 class="section-title">Krosna <span class="gold">Aparatları</span></h1>
+      <p class="section-description">Krosna aparatları peyklərdən gələn siqnalları qəbul edən, onları dekod edən və televizor üçün baxıla bilən TV kanallarına çevirən cihazlardır. HD və 4K dəstəyi ilə.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Products Grid -->
+<section class="product-category" style="padding: 60px 0;">
+  <div class="container">
+    <div class="products-grid">
+      <!-- Mini Krosna Aparatları -->
+      <div class="product-card">
+        <div class="product-image">
+          <div class="product-placeholder"><i class="fas fa-satellite-dish"></i></div>
+          <div class="product-badge new">Yeni</div>
+          <div class="product-overlay">
+            <a routerLink="/" fragment="contact" class="btn btn-sm">Qiymət Al</a>
+            <a href="https://tap.az/viplar/..." target="_blank" rel="noopener noreferrer" class="btn btn-sm" style="margin-top: 10px; background: transparent; border: 1px solid var(--white);"><i class="fas fa-external-link-alt"></i> tap.az-da Bax</a>
+          </div>
+        </div>
+        <div class="product-content">
+          <h4 class="product-name">Mini Krosna Aparatları</h4>
+          <p class="product-desc">Kompakt ölçüdə mini krosna aparatları. Peyk siqnallarını qəbul edir və HD keyfiyyətdə TV kanalları təmin edir.</p>
+          <div class="product-features">
+            <span><i class="fas fa-check"></i> HD Dəstəyi</span>
+            <span><i class="fas fa-check"></i> Kompakt Ölçü</span>
+            <span><i class="fas fa-check"></i> USB Qidalanma</span>
+            <span><i class="fas fa-check"></i> Universal</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Krosna Aparatları -->
+      <div class="product-card">
+        <div class="product-image">
+          <div class="product-placeholder"><i class="fas fa-satellite-dish"></i></div>
+          <div class="product-badge">Populyar</div>
+          <div class="product-overlay">
+            <a routerLink="/" fragment="contact" class="btn btn-sm">Qiymət Al</a>
+            <a href="https://tap.az/viplar/..." target="_blank" rel="noopener noreferrer" class="btn btn-sm" style="margin-top: 10px; background: transparent; border: 1px solid var(--white);"><i class="fas fa-external-link-alt"></i> tap.az-da Bax</a>
+          </div>
+        </div>
+        <div class="product-content">
+          <h4 class="product-name">Krosna Aparatları</h4>
+          <p class="product-desc">Yüksək keyfiyyətli krosna aparatları. HD və 4K keyfiyyətdə peyk kanallarını izləmək üçün. Çoxlu peyk dəstəyi.</p>
+          <div class="product-features">
+            <span><i class="fas fa-check"></i> HD & 4K Dəstəyi</span>
+            <span><i class="fas fa-check"></i> Çoxlu Peyk</span>
+            <span><i class="fas fa-check"></i> Yüksək Keyfiyyət</span>
+            <span><i class="fas fa-check"></i> Universal</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Back to Categories -->
+<section style="padding: 40px 0; background: var(--black-light);">
+  <div class="container" style="text-align: center;">
+    <a routerLink="/products/tv-accessories" class="btn btn-outline">
+      <i class="fas fa-arrow-left"></i>
+      <span>Bütün TV Aksesuarlarına Qayıt</span>
+    </a>
+  </div>
+</section>
+
+<app-footer></app-footer>
+<app-back-to-top></app-back-to-top>
+

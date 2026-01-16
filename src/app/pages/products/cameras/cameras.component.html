@@ -1,0 +1,115 @@
+<app-header></app-header>
+
+<!-- Breadcrumb -->
+<section style="padding: 120px 0 40px; background: var(--black-light);">
+  <div class="container">
+    <div style="display: flex; align-items: center; gap: 12px; font-size: 14px; color: var(--gray);">
+      <a routerLink="/" style="color: var(--gray-light);">Ana Səhifə</a>
+      <i class="fas fa-chevron-right" style="font-size: 10px;"></i>
+      <span style="color: var(--gold);">Təhlükəsizlik Kameraları</span>
+    </div>
+  </div>
+</section>
+
+<!-- Page Header -->
+<section style="padding: 60px 0; background: var(--black);">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Məhsullarımız</span>
+      <h1 class="section-title">Təhlükəsizlik <span class="gold">Kameraları</span></h1>
+      <p class="section-description">Eviniz və işinizin təhlükəsizliyi üçün ən yaxşı keyfiyyətli kamera həlləri</p>
+    </div>
+  </div>
+</section>
+
+<!-- Category Grid -->
+<section class="product-category" style="padding: 60px 0;">
+  <div class="container">
+    <div class="products-grid" style="grid-template-columns: repeat(2, 1fr); gap: 40px;">
+      <!-- WiFi Kameralar -->
+      <div class="product-card" style="cursor: pointer;" [routerLink]="['/products/cameras', 'wifi']">
+        <div class="product-image" style="height: 250px;">
+          <div class="product-placeholder">
+            <i class="fas fa-wifi" style="font-size: 48px;"></i>
+          </div>
+          <div class="product-badge">Populyar</div>
+        </div>
+        <div class="product-content">
+          <h3 class="product-name" style="font-size: 24px; margin-bottom: 16px;">Indoor Wifi Kameralar</h3>
+          <p class="product-desc" style="font-size: 16px; margin-bottom: 20px;">Simsiz bağlantı ilə asanlıqla quraşdırın. Telefondan canlı izləyin və idarə edin.</p>
+          <div class="product-features" style="margin-bottom: 24px;">
+            <span><i class="fas fa-check"></i> 1080p HD</span>
+            <span><i class="fas fa-check"></i> Gecə Görüntüsü</span>
+            <span><i class="fas fa-check"></i> Mobil Tətbiq</span>
+            <span><i class="fas fa-check"></i> WiFi Bağlantı</span>
+          </div>
+          <a [routerLink]="['/products/cameras', 'wifi']" class="btn btn-primary btn-block">Məhsullara Bax</a>
+        </div>
+      </div>
+
+      <!-- Outdoor Kameralar -->
+      <div class="product-card" style="cursor: pointer;" [routerLink]="['/products/cameras', 'ptz']">
+        <div class="product-image" style="height: 250px;">
+          <div class="product-placeholder">
+            <i class="fas fa-home" style="font-size: 48px;"></i>
+          </div>
+          <div class="product-badge">Ən Çox Satılan</div>
+        </div>
+        <div class="product-content">
+          <h3 class="product-name" style="font-size: 24px; margin-bottom: 16px;">Outdoor Wifi Kameralar</h3>
+          <p class="product-desc" style="font-size: 16px; margin-bottom: 20px;">Küçə və açıq sahələr üçün hazırlanmış möhkəm və suya davamlı kameralar. Hava şəraitindən asılı olmayaraq işləyir.</p>
+          <div class="product-features" style="margin-bottom: 24px;">
+            <span><i class="fas fa-check"></i> IP65/IP66 Suya Davamlı</span>
+            <span><i class="fas fa-check"></i> Gecə Görüntüsü</span>
+            <span><i class="fas fa-check"></i> WiFi Bağlantı</span>
+          </div>
+          <a [routerLink]="['/products/cameras', 'ptz']" class="btn btn-primary btn-block">Məhsullara Bax</a>
+        </div>
+      </div>
+
+      <!-- Solar Panelli Kameralar -->
+      <div class="product-card" style="cursor: pointer;" [routerLink]="['/products/cameras', 'panel']">
+        <div class="product-image" style="height: 250px;">
+          <div class="product-placeholder">
+            <i class="fas fa-solar-panel" style="font-size: 48px;"></i>
+          </div>
+          <div class="product-badge new">Yeni</div>
+        </div>
+        <div class="product-content">
+          <h3 class="product-name" style="font-size: 24px; margin-bottom: 16px;">Solar Panelli Kameralar</h3>
+          <p class="product-desc" style="font-size: 16px; margin-bottom: 20px;">Günəş enerjisi ilə işləyən müstəqil kameralar. Kabelsiz quraşdırma və elektrik ehtiyacı yoxdur.</p>
+          <div class="product-features" style="margin-bottom: 24px;">
+            <span><i class="fas fa-check"></i> Günəş Paneli</span>
+            <span><i class="fas fa-check"></i> Kabelsiz Quraşdırma</span>
+            <span><i class="fas fa-check"></i> Ekoloji Həll</span>
+          </div>
+          <a [routerLink]="['/products/cameras', 'panel']" class="btn btn-primary btn-block">Məhsullara Bax</a>
+        </div>
+      </div>
+
+      <!-- 4G Sim Kartlı Kameralar -->
+      <div class="product-card" style="cursor: pointer;" [routerLink]="['/products/cameras', '4g']">
+        <div class="product-image" style="height: 250px;">
+          <div class="product-placeholder">
+            <i class="fas fa-sim-card" style="font-size: 48px;"></i>
+          </div>
+          <div class="product-badge pro">Pro</div>
+        </div>
+        <div class="product-content">
+          <h3 class="product-name" style="font-size: 24px; margin-bottom: 16px;">4G Sim Kartlı Kameralar</h3>
+          <p class="product-desc" style="font-size: 16px; margin-bottom: 20px;">WiFi bağlantıya ehtiyac yoxdur. Sim kartla mobil şəbəkə üzərindən işləyir. Hər yerdə quraşdırıla bilər.</p>
+          <div class="product-features" style="margin-bottom: 24px;">
+            <span><i class="fas fa-check"></i> 4G Mobil Şəbəkə</span>
+            <span><i class="fas fa-check"></i> WiFi Ehtiyacı Yoxdur</span>
+            <span><i class="fas fa-check"></i> Uzaq Məsafə</span>
+            <span><i class="fas fa-check"></i> Müstəqil İşləmə</span>
+          </div>
+          <a [routerLink]="['/products/cameras', '4g']" class="btn btn-primary btn-block">Məhsullara Bax</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<app-footer></app-footer>
+<app-back-to-top></app-back-to-top>

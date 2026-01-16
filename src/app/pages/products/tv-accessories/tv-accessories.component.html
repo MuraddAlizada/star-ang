@@ -1,0 +1,117 @@
+<app-header></app-header>
+
+<!-- Breadcrumb -->
+<section style="padding: 120px 0 40px; background: var(--black-light);">
+  <div class="container">
+    <div style="display: flex; align-items: center; gap: 12px; font-size: 14px; color: var(--gray);">
+      <a routerLink="/" style="color: var(--gray-light);">Ana Səhifə</a>
+      <i class="fas fa-chevron-right" style="font-size: 10px;"></i>
+      <span style="color: var(--gold);">TV Aksesuarları</span>
+    </div>
+  </div>
+</section>
+
+<!-- Page Header -->
+<section style="padding: 60px 0; background: var(--black);">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Məhsullarımız</span>
+      <h1 class="section-title">TV <span class="gold">Aksesuarları</span></h1>
+      <p class="section-description">DVBT aparatları, kronşteynlər, kabellər və pultlar. Televizorunuzu ağıllı funksiyalarla təchiz edin.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Category Grid -->
+<section class="product-category" style="padding: 60px 0;">
+  <div class="container">
+    <div class="products-grid" style="grid-template-columns: repeat(2, 1fr); gap: 40px;">
+      <!-- DVBT Receivers -->
+      <div class="product-card" style="cursor: pointer;" [routerLink]="['/products/tv-accessories', 'tv-box']">
+        <div class="product-image" style="height: 250px;">
+          <div class="product-placeholder"><i class="fas fa-box" style="font-size: 48px;"></i></div>
+          <div class="product-badge">Populyar</div>
+        </div>
+        <div class="product-content">
+          <h3 class="product-name" style="font-size: 24px; margin-bottom: 16px;">DVBT Receivers</h3>
+          <p class="product-desc" style="font-size: 16px; margin-bottom: 20px;">Rəqəmsal kabel yayımı üçün DVBT receiver cihazları. Orijinal məhsul və Full HD keyfiyyəti.</p>
+          <div class="product-features" style="margin-bottom: 24px;">
+            <span><i class="fas fa-check"></i> Orijinal Məhsul</span>
+            <span><i class="fas fa-check"></i> Full HD Dəstəyi</span>
+            <span><i class="fas fa-check"></i> Rəqəmsal Yayım</span>
+          </div>
+          <a [routerLink]="['/products/tv-accessories', 'tv-box']" class="btn btn-primary btn-block">Məhsullara Bax</a>
+        </div>
+      </div>
+
+      <!-- TV Kronşteynləri -->
+      <div class="product-card" style="cursor: pointer;" [routerLink]="['/products/tv-accessories', 'kronstein']">
+        <div class="product-image" style="height: 250px;">
+          <div class="product-placeholder"><i class="fas fa-display" style="font-size: 48px;"></i></div>
+        </div>
+        <div class="product-content">
+          <h3 class="product-name" style="font-size: 24px; margin-bottom: 16px;">TV Kronşteynləri</h3>
+          <p class="product-desc" style="font-size: 16px; margin-bottom: 20px;">Divar üçün möhkəm və etibarlı tutucular.</p>
+          <div class="product-features" style="margin-bottom: 24px;">
+            <span><i class="fas fa-check"></i> 32-75 düym</span>
+            <span><i class="fas fa-check"></i> Bucaq tənzimi</span>
+          </div>
+          <a [routerLink]="['/products/tv-accessories', 'kronstein']" class="btn btn-primary btn-block">Məhsullara Bax</a>
+        </div>
+      </div>
+
+      <!-- HDMI Kabellər -->
+      <div class="product-card" style="cursor: pointer;" [routerLink]="['/products/tv-accessories', 'kabeller']">
+        <div class="product-image" style="height: 250px;">
+          <div class="product-placeholder"><i class="fas fa-plug" style="font-size: 48px;"></i></div>
+        </div>
+        <div class="product-content">
+          <h3 class="product-name" style="font-size: 24px; margin-bottom: 16px;">HDMI Kabellər</h3>
+          <p class="product-desc" style="font-size: 16px; margin-bottom: 20px;">Yüksək sürətli HDMI 2.1 kabellər. 8K dəstəyi.</p>
+          <div class="product-features" style="margin-bottom: 24px;">
+            <span><i class="fas fa-check"></i> HDMI 2.1</span>
+            <span><i class="fas fa-check"></i> 48Gbps</span>
+          </div>
+          <a [routerLink]="['/products/tv-accessories', 'kabeller']" class="btn btn-primary btn-block">Məhsullara Bax</a>
+        </div>
+      </div>
+
+      <!-- Krosna Aparatları -->
+      <div class="product-card" style="cursor: pointer;" [routerLink]="['/products/tv-accessories', 'krosna']">
+        <div class="product-image" style="height: 250px;">
+          <div class="product-placeholder"><i class="fas fa-satellite-dish" style="font-size: 48px;"></i></div>
+        </div>
+        <div class="product-content">
+          <h3 class="product-name" style="font-size: 24px; margin-bottom: 16px;">Krosna Aparatları</h3>
+          <p class="product-desc" style="font-size: 16px; margin-bottom: 20px;">Krosna aparatları peyklərdən gələn siqnalları qəbul və dekod edən, televizor üçün baxıla bilən kanallara çevirən cihazdır.</p>
+          <div class="product-features" style="margin-bottom: 24px;">
+            <span><i class="fas fa-check"></i> Mini Receivers</span>
+            <span><i class="fas fa-check"></i> Receivers</span>
+            <span><i class="fas fa-check"></i> HD/4K Dəstəyi</span>
+          </div>
+          <a [routerLink]="['/products/tv-accessories', 'krosna']" class="btn btn-primary btn-block">Məhsullara Bax</a>
+        </div>
+      </div>
+
+      <!-- Pultlar & Aksesuarlar -->
+      <div class="product-card" style="cursor: pointer;" [routerLink]="['/products/tv-accessories', 'pultlar']">
+        <div class="product-image" style="height: 250px;">
+          <div class="product-placeholder"><i class="fas fa-keyboard" style="font-size: 48px;"></i></div>
+        </div>
+        <div class="product-content">
+          <h3 class="product-name" style="font-size: 24px; margin-bottom: 16px;">Pultlar & Aksesuarlar</h3>
+          <p class="product-desc" style="font-size: 16px; margin-bottom: 20px;">Simsiz klaviaturalar, TV pultları və digər Bluetooth aksesuarlar. Universal uyğunluq və rahat istifadə.</p>
+          <div class="product-features" style="margin-bottom: 24px;">
+            <span><i class="fas fa-check"></i> Universal Pult</span>
+            <span><i class="fas fa-check"></i> Bluetooth</span>
+            <span><i class="fas fa-check"></i> Simsiz Klaviatura</span>
+          </div>
+          <a [routerLink]="['/products/tv-accessories', 'pultlar']" class="btn btn-primary btn-block">Məhsullara Bax</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<app-footer></app-footer>
+<app-back-to-top></app-back-to-top>

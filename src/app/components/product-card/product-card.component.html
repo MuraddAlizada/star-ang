@@ -1,0 +1,21 @@
+<div class="product-card" [routerLink]="product.link" style="cursor: pointer;">
+  <div class="product-image">
+    <img [src]="product.image" [alt]="product.name" loading="lazy">
+    <div class="product-badge" *ngIf="product.badge" [class]="product.badgeType || 'popular'">
+      {{ product.badge }}
+    </div>
+    <div class="product-overlay">
+      <a [routerLink]="product.link" class="btn btn-sm">Ətraflı</a>
+    </div>
+  </div>
+  <div class="product-content">
+    <h4 class="product-name">{{ product.name }}</h4>
+    <p class="product-desc">{{ product.description }}</p>
+    <div class="product-features">
+      <span *ngFor="let feature of product.features">
+        <i class="fas fa-check"></i> {{ feature }}
+      </span>
+    </div>
+  </div>
+</div>
+

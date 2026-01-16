@@ -1,0 +1,31 @@
+<div class="search-wrapper">
+  <button class="search-toggle" (click)="toggleSearch()" aria-label="Axtarış">
+    <i class="fas fa-search"></i>
+  </button>
+  <div class="search-box" [class.active]="isOpen">
+    <input 
+      #searchInput
+      type="search" 
+      [(ngModel)]="searchQuery"
+      (input)="onSearchInput()"
+      placeholder="Məhsul axtar..." 
+      aria-label="Məhsul axtarış">
+    <button class="search-close" (click)="closeSearch()" aria-label="Axtarışı bağla">
+      <i class="fas fa-times"></i>
+    </button>
+    <div class="search-results" [class.active]="showResults && searchResults.length > 0">
+      <a 
+        *ngFor="let product of searchResults" 
+        [routerLink]="product.link"
+        (click)="onResultClick()"
+        class="search-results-item">
+        <h4 [innerHTML]="highlightMatch(product.name, searchQuery)"></h4>
+        <p>{{ product.description }}</p>
+      </a>
+      <div *ngIf="showResults && searchResults.length === 0 && searchQuery.length >= 2" class="search-results-empty">
+        Məhsul tapılmadı
+      </div>
+    </div>
+  </div>
+</div>
+

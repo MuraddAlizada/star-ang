@@ -1,0 +1,87 @@
+<app-header></app-header>
+
+<!-- Breadcrumb -->
+<section style="padding: 120px 0 40px; background: var(--black-light);">
+  <div class="container">
+    <div style="display: flex; align-items: center; gap: 12px; font-size: 14px; color: var(--gray);">
+      <a routerLink="/" style="color: var(--gray-light);">Ana Səhifə</a>
+      <i class="fas fa-chevron-right" style="font-size: 10px;"></i>
+      <span style="color: var(--gold);">TV Boxlar</span>
+    </div>
+  </div>
+</section>
+
+<!-- Page Header -->
+<section style="padding: 60px 0; background: var(--black);">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Premium Məhsullar</span>
+      <h1 class="section-title">TV <span class="gold">Boxlar</span></h1>
+      <p class="section-description">Android TV qutuları. Televizorunuzu ağıllı funksiyalarla təchiz edən cihazlar. Minlərlə kanal və tətbiq dəstəyi ilə.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Category Grid -->
+<section class="product-category" style="padding: 60px 0;">
+  <div class="container">
+    <div class="products-grid" style="grid-template-columns: repeat(2, 1fr); gap: 40px;">
+      <!-- Premium Android TV Boxlar -->
+      <div class="product-card" style="cursor: pointer;" [routerLink]="['/products/tv-boxes', 'android']">
+        <div class="product-image" style="height: 250px;">
+          <div class="product-placeholder"><i class="fab fa-android" style="font-size: 48px;"></i></div>
+          <div class="product-badge">Populyar</div>
+        </div>
+        <div class="product-content">
+          <h3 class="product-name" style="font-size: 24px; margin-bottom: 16px;">Premium Android TV Boxlar</h3>
+          <p class="product-desc" style="font-size: 16px; margin-bottom: 20px;">Yüksək keyfiyyətli Android TV Boxlar. TV kanalları, tətbiqlər və streaming xidmətləri. Android dəstəyi ilə müasir performans.</p>
+          <div class="product-features" style="margin-bottom: 24px;">
+            <span><i class="fas fa-check"></i> Android 11-14</span>
+            <span><i class="fas fa-check"></i> 4K Dəstəyi</span>
+            <span><i class="fas fa-check"></i> WiFi + Ethernet</span>
+          </div>
+          <a [routerLink]="['/products/tv-boxes', 'android']" class="btn btn-primary btn-block">Məhsullara Bax</a>
+        </div>
+      </div>
+
+      <!-- Android TV Boxlar -->
+      <div class="product-card" style="cursor: pointer;" [routerLink]="['/products/tv-boxes', '4k']">
+        <div class="product-image" style="height: 250px;">
+          <div class="product-placeholder"><i class="fas fa-tv" style="font-size: 48px;"></i></div>
+          <div class="product-badge new">Yeni</div>
+        </div>
+        <div class="product-content">
+          <h3 class="product-name" style="font-size: 24px; margin-bottom: 16px;">Android TV Boxlar</h3>
+          <p class="product-desc" style="font-size: 16px; margin-bottom: 20px;">Köhnə televizorlarınızı smart edin! Android OS ilə minlərlə kanal, tətbiq və streaming xidməti.</p>
+          <div class="product-features" style="margin-bottom: 24px;">
+            <span><i class="fas fa-check"></i> HD Görüntü</span>
+            <span><i class="fas fa-check"></i> Smart Funksiyalar</span>
+            <span><i class="fas fa-check"></i> Streaming Dəstəyi</span>
+          </div>
+          <a [routerLink]="['/products/tv-boxes', '4k']" class="btn btn-primary btn-block">Məhsullara Bax</a>
+        </div>
+      </div>
+
+      <!-- IPTV Xidməti -->
+      <div class="product-card" style="cursor: pointer;" [routerLink]="['/products/tv-boxes', 'pro']">
+        <div class="product-image" style="height: 250px;">
+          <div class="product-placeholder"><i class="fas fa-rocket" style="font-size: 48px;"></i></div>
+          <div class="product-badge pro">Pro</div>
+        </div>
+        <div class="product-content">
+          <h3 class="product-name" style="font-size: 24px; margin-bottom: 16px;">IPTV Xidməti</h3>
+          <p class="product-desc" style="font-size: 16px; margin-bottom: 20px;">Peşəkar IPTV xidmətləri. Yüzlərlə TV kanalı, idman kanalları və HD keyfiyyət. 1 illik abunə paketləri.</p>
+          <div class="product-features" style="margin-bottom: 24px;">
+            <span><i class="fas fa-check"></i> 1 İllik Abunə</span>
+            <span><i class="fas fa-check"></i> TV Kanalları</span>
+            <span><i class="fas fa-check"></i> İdman Kanalları</span>
+          </div>
+          <a [routerLink]="['/products/tv-boxes', 'pro']" class="btn btn-primary btn-block">Məhsullara Bax</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<app-footer></app-footer>
+<app-back-to-top></app-back-to-top>
