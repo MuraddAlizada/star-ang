@@ -3,7 +3,7 @@ import { CommonModule } from '@angular/common';
 import { RouterModule } from '@angular/router';
 import { SeoService, BreadcrumbItem } from '../../services/seo.service';
 
-export { BreadcrumbItem };
+export type { BreadcrumbItem };
 
 @Component({
   selector: 'app-breadcrumb',

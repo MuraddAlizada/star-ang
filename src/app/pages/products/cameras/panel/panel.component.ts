@@ -4,8 +4,8 @@ import { RouterModule } from '@angular/router';
 import { HeaderComponent } from '../../../../components/header/header.component';
 import { FooterComponent } from '../../../../components/footer/footer.component';
 import { BackToTopComponent } from '../../../../components/back-to-top/back-to-top.component';
-import { BreadcrumbComponent, BreadcrumbItem } from '../../../../components/breadcrumb/breadcrumb.component';
-import { SeoService } from '../../../../services/seo.service';
+import { BreadcrumbComponent } from '../../../../components/breadcrumb/breadcrumb.component';
+import { SeoService, BreadcrumbItem } from '../../../../services/seo.service';
 
 @Component({
   selector: 'app-panel',
